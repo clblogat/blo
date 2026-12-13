@@ -1,0 +1,13 @@
+{
+  "title": "An example blog",
+  "description": "The blog of Nick.",
+  "intro": "Hi, I'm **Nick**. This is where I think out loud: half-finished ideas, things I learned, and notes I want to find again later.",
+  "author": "Nick",
+  "avatar": "images/avatar.svg",
+  "icon": "💭",
+  "language": "en",
+  "search": true,
+  "links": [
+    "https://github.com/clblogat"
+  ]
+}
